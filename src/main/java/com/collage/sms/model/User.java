@@ -132,7 +132,7 @@ public class User {
 
     //update Methods
 
-    public void updateUsername(String username) {
+    public void updateUsername(String userName) {
         this.userName = userName;
     }
 
