@@ -2,9 +2,8 @@ package com.collage.sms.model;
 
 import com.collage.sms.enums.UserRole;
 import com.collage.sms.enums.UserStatus;
-
 import java.time.LocalDateTime;
-import java.util.PrimitiveIterator;
+
 
 public class User {
 
