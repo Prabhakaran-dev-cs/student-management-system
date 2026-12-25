@@ -1,0 +1,11 @@
+
+# MySQL Database Configuration
+
+# Database connection URL
+db.url=jdbc:mysql://localhost:3306/student_management_system
+
+# Database username
+db.username=your_mysql_username
+
+# Database password
+db.password=your_mysql_password
